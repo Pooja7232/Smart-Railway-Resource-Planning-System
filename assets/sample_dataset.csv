@@ -1,0 +1,16 @@
+Train_ID,Route,Source,Destination,Date,Time,Passenger_Count,Number_of_Coaches,Platform,Delay_Minutes,Holiday,Weekend
+201,Delhi-Mumbai,Delhi,Mumbai,2024-03-01,08:00,780,12,3,5,0,0
+202,Delhi-Mumbai,Delhi,Mumbai,2024-03-02,08:00,950,14,3,12,0,1
+203,Delhi-Mumbai,Delhi,Mumbai,2024-03-03,08:00,1020,15,4,18,0,1
+204,Mumbai-Chennai,Mumbai,Chennai,2024-03-01,09:30,640,10,2,0,0,0
+205,Mumbai-Chennai,Mumbai,Chennai,2024-03-02,09:30,880,13,2,15,0,1
+206,Hyderabad-Bangalore,Hyderabad,Bangalore,2024-03-01,07:45,560,9,1,6,0,0
+207,Hyderabad-Bangalore,Hyderabad,Bangalore,2024-03-02,07:45,810,12,1,10,0,1
+208,Chennai-Kolkata,Chennai,Kolkata,2024-03-01,18:00,720,11,5,20,0,0
+209,Chennai-Kolkata,Chennai,Kolkata,2024-03-03,18:00,990,14,5,25,0,1
+210,Bangalore-Delhi,Bangalore,Delhi,2024-03-01,20:15,890,13,6,14,0,0
+211,Bangalore-Delhi,Bangalore,Delhi,2024-03-02,20:15,1120,16,6,30,0,1
+212,Delhi-Mumbai,Delhi,Mumbai,2024-03-15,08:00,1180,16,3,22,1,0
+213,Mumbai-Chennai,Mumbai,Chennai,2024-03-16,09:30,930,14,2,16,0,1
+214,Hyderabad-Bangalore,Hyderabad,Bangalore,2024-03-17,07:45,1040,15,1,12,0,1
+215,Chennai-Kolkata,Chennai,Kolkata,2024-03-18,18:00,1150,16,5,28,0,0

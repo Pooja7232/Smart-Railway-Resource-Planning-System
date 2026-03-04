@@ -1,0 +1,16 @@
+Train_ID,Route,Date,Time,Passenger_Count,Number_of_Coaches,Platform,Delay_Minutes,Holiday,Weekend
+101,Delhi-Mumbai,2024-01-01,08:00,850,12,3,10,1,0
+102,Delhi-Mumbai,2024-01-02,08:00,720,12,3,5,0,0
+103,Delhi-Mumbai,2024-01-06,08:00,980,14,4,15,0,1
+104,Mumbai-Chennai,2024-01-01,09:30,640,10,2,0,1,0
+105,Mumbai-Chennai,2024-01-07,09:30,890,13,2,12,0,1
+106,Hyderabad-Bangalore,2024-01-03,07:45,560,9,1,8,0,0
+107,Hyderabad-Bangalore,2024-01-07,07:45,820,12,1,5,0,1
+108,Chennai-Kolkata,2024-01-04,18:00,730,11,5,20,0,0
+109,Chennai-Kolkata,2024-01-06,18:00,1020,15,5,25,0,1
+110,Bangalore-Delhi,2024-01-05,20:15,910,13,6,18,0,0
+111,Bangalore-Delhi,2024-01-07,20:15,1150,16,6,30,0,1
+112,Delhi-Mumbai,2024-02-14,08:00,1200,16,3,22,0,0
+113,Mumbai-Chennai,2024-02-15,09:30,750,11,2,5,0,0
+114,Hyderabad-Bangalore,2024-02-17,07:45,950,14,1,14,0,1
+115,Chennai-Kolkata,2024-02-18,18:00,1100,15,5,27,0,1
