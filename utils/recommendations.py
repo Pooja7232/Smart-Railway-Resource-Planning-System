@@ -1,14 +1,6 @@
+# utils/recommendations.py
 def recommend_resources(predicted_passengers, current_coaches):
-    
-    capacity_per_coach = 72
-    total_capacity = current_coaches * capacity_per_coach
-    
-    if predicted_passengers > total_capacity:
-        extra_coaches = (predicted_passengers - total_capacity) // capacity_per_coach + 1
-        return f"Add {extra_coaches} extra coaches"
-    
-    elif predicted_passengers < total_capacity * 0.5:
-        return "Consider reducing coaches"
-    
-    else:
-        return "Current allocation is optimal"
+    # Simple logic: 1 coach per 100 passengers
+    required_coaches = (predicted_passengers // 100) + 1
+    additional_coaches = max(0, required_coaches - current_coaches)
+    return additional_coaches

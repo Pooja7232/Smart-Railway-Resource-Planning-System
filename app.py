@@ -18,9 +18,9 @@ st.set_page_config(
 st.title("🚆 Smart Railway Resource Planning System")
 
 # -----------------------------
-# 2️⃣ Load Dataset Directly
+# 2️⃣ Load Dataset Automatically
 # -----------------------------
-DATA_PATH = "data/railway_dataset.csv"  # make sure this CSV is in the same folder
+DATA_PATH = "data/railway_dataset.csv"
 
 @st.cache_data
 def load_data(path):
@@ -52,8 +52,13 @@ if 'Date' in df.columns:
     daily_demand = df.groupby('Date')['Passenger_Count'].sum()
     st.line_chart(daily_demand)
 
+if 'Platform_Number' in df.columns:
+    st.subheader("Platform Usage")
+    platform_usage = df.groupby('Platform_Number')['Passenger_Count'].sum()
+    st.bar_chart(platform_usage)
+
 # -----------------------------
-# 5️⃣ Train Prediction Model
+# 5️⃣ Prediction Inputs
 # -----------------------------
 st.subheader("Predict Passenger Demand")
 model = train_model(df)
@@ -72,22 +77,11 @@ if st.button("Predict Demand"):
     predicted = predict_demand(model, day, month, holiday)
     st.success(f"Predicted Passenger Count: {predicted}")
 
-    # -----------------------------
-    # 6️⃣ Resource Recommendation
-    # -----------------------------
     recommendation = recommend_resources(predicted, current_coaches)
-    st.info(f"Recommendation: {recommendation}")
+    st.info(f"Recommended Additional Coaches: {recommendation}")
 
 # -----------------------------
-# 7️⃣ Platform Usage Insights (Optional)
-# -----------------------------
-if 'Platform_Number' in df.columns:
-    st.subheader("Platform Usage")
-    platform_usage = df.groupby('Platform_Number')['Passenger_Count'].sum()
-    st.bar_chart(platform_usage)
-
-# -----------------------------
-# 8️⃣ Additional Insights
+# 6️⃣ High-Demand Routes & Resource Allocation
 # -----------------------------
 st.subheader("High-Demand Routes")
 high_demand_routes = route_demand[route_demand > route_demand.mean()]
